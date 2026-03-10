@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 224 14% 10%;
+    --foreground: 213 31% 91%;
+
+    --card: 224 14% 13%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 224 14% 13%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 232 72% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 14% 18%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 223 14% 18%;
+    --muted-foreground: 215 16% 58%;
+
+    --accent: 232 72% 22%;
+    --accent-foreground: 232 72% 82%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 14% 20%;
+    --input: 222 14% 20%;
+    --ring: 232 72% 62%;
+
+    --radius: 0.75rem;
+
+    font-family: 'Inter', system-ui, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    min-width: 320px;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+}
